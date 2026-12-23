@@ -44,10 +44,6 @@ Building quant trading systems and agentic workflows
 - **Agentic engineering** — shipping trading, research, and GTM workflows with coding agents
 - **Learning in public** — smaller public tools while the core stack stays private for now
 
-## GitHub Activity
-
-![GitHub Contribution Graph](./assets/contributions.svg)
-
 ## Connect
 
 [![X](https://img.shields.io/badge/-@saushank_-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/saushank_)
@@ -60,10 +56,6 @@ Building quant trading systems and agentic workflows
 ### Previously
 
 - Co-Founder, **3poch**
-- Founder, **RefreshMint**
-- Head of Marketing & Sales / CX, **PaySense**
-- Head–India Trust Operations, **eBay**
-- Commercial Banking, **Citi**
 
 ### Philosophy
 
